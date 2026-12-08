@@ -1,0 +1,32 @@
+# Dependencies & build artifacts
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist
+coverage
+.nyc_output
+
+# Environment & secrets (never bake secrets into Docker image)
+.env
+.env.*
+
+# Git & editor metadata
+.git
+.gitignore
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+
+# Tests, docs & local SQLite files
+test
+*.md
+prisma/*.db
+prisma/*.db-journal
+
+# Docker files
+Dockerfile
+docker-compose.yml
+.dockerignore
